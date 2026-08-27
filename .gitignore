@@ -1,0 +1,14 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Temporary render/export artifacts
+*.tmp
+*.bak
+*.log
+dist/
+build/
+node_modules/

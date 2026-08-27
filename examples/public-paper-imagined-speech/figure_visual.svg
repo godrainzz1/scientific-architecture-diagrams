@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Intuitive BCI Communication: Imagined Speech + Visual Imagery</title>
+  <desc id="desc">Original illustrated summary of the public experiment and analysis architecture from Lee et al. 2020.</desc>
+  <defs>
+    <marker id="arrowTeal" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#2f8f9d"/></marker>
+    <marker id="arrowViolet" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#7451c8"/></marker>
+    <marker id="arrowAmber" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#d28a23"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#64748b" flood-opacity="0.16"/></filter>
+  </defs>
+  <rect width="1800" height="1000" fill="#ffffff"/>
+
+  <text x="900" y="58" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#102a43">Intuitive BCI Communication: Imagined Speech + Visual Imagery</text>
+  <text x="900" y="94" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#46617b">Public-paper experiment and analysis overview</text>
+
+  <!-- TASKS -->
+  <g filter="url(#shadow)">
+    <rect x="28" y="138" width="420" height="650" rx="18" fill="#f1fbfc" stroke="#7fc4cc" stroke-width="2"/>
+  </g>
+  <text x="238" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#176b77">PARTICIPANTS &amp; TASKS</text>
+
+  <!-- participant icon -->
+  <g transform="translate(56 230)">
+    <path d="M46 128 C18 147 12 203 14 262 L153 262 C151 202 143 146 113 128 Z" fill="#cad8e5" stroke="#35546c" stroke-width="3"/>
+    <path d="M73 113 L73 145 M98 113 L98 145" stroke="#35546c" stroke-width="7" stroke-linecap="round"/>
+    <ellipse cx="85" cy="72" rx="51" ry="61" fill="#f1c5a7" stroke="#35546c" stroke-width="3"/>
+    <path d="M34 70 C34 18 52 -8 89 -6 C129 -4 139 30 136 69 C124 46 112 36 93 33 C71 31 53 41 34 70 Z" fill="#273746" stroke="#1b2733" stroke-width="3"/>
+    <path d="M39 51 C52 18 111 10 132 51" fill="none" stroke="#e5f6f8" stroke-width="3"/>
+    <g fill="#e5f6f8" stroke="#2f8f9d" stroke-width="2">
+      <circle cx="52" cy="45" r="5"/><circle cx="69" cy="31" r="5"/><circle cx="88" cy="26" r="5"/><circle cx="108" cy="31" r="5"/><circle cx="124" cy="45" r="5"/>
+      <circle cx="61" cy="60" r="5"/><circle cx="83" cy="53" r="5"/><circle cx="105" cy="60" r="5"/>
+    </g>
+    <path d="M136 105 C166 115 172 138 162 159" fill="none" stroke="#35546c" stroke-width="3"/>
+    <circle cx="162" cy="159" r="11" fill="#f1c5a7" stroke="#35546c" stroke-width="3"/>
+    <path d="M151 206 C176 190 184 161 173 145" fill="none" stroke="#35546c" stroke-width="9" stroke-linecap="round"/>
+    <path d="M172 145 L191 137" stroke="#35546c" stroke-width="7" stroke-linecap="round"/>
+    <text x="85" y="280" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#35546c">EEG participant</text>
+  </g>
+
+  <g>
+    <rect x="232" y="222" width="184" height="78" rx="12" fill="#e4f5f6" stroke="#2f8f9d" stroke-width="2"/>
+    <path d="M252 242 h44 a12 12 0 0 1 12 12 v12 a12 12 0 0 1 -12 12 h-20 l-11 10 v-10 h-13 a12 12 0 0 1 -12 -12 v-12 a12 12 0 0 1 12 -12 z" fill="#ffffff" stroke="#2f8f9d" stroke-width="2"/>
+    <text x="356" y="258" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#176b77">Imagined</text>
+    <text x="356" y="280" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#176b77">speech</text>
+  </g>
+  <g>
+    <rect x="232" y="320" width="184" height="78" rx="12" fill="#e4f5f6" stroke="#2f8f9d" stroke-width="2"/>
+    <rect x="252" y="338" width="48" height="36" rx="5" fill="#ffffff" stroke="#2f8f9d" stroke-width="2"/>
+    <circle cx="276" cy="356" r="10" fill="#c8e7ea" stroke="#2f8f9d" stroke-width="2"/>
+    <path d="M309 363 C322 347 336 347 349 363" fill="none" stroke="#2f8f9d" stroke-width="3"/>
+    <text x="380" y="356" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#176b77">Visual</text>
+    <text x="380" y="378" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#176b77">imagery</text>
+  </g>
+
+  <rect x="232" y="425" width="184" height="56" rx="28" fill="#2f8f9d"/>
+  <text x="324" y="461" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#ffffff">22 subjects</text>
+  <rect x="54" y="525" width="368" height="88" rx="12" fill="#ffffff" stroke="#2f8f9d" stroke-width="2"/>
+  <text x="238" y="560" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#164e63">12 words / phrases + rest</text>
+  <text x="238" y="591" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#164e63">13 classes</text>
+  <text x="238" y="702" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#46617b">Two intuitive paradigms, one task set</text>
+
+  <!-- EEG PIPELINE -->
+  <g filter="url(#shadow)"><rect x="478" y="138" width="474" height="650" rx="18" fill="#faf9ff" stroke="#b7a8e8" stroke-width="2"/></g>
+  <text x="715" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#5b3cad">EEG FEATURE PIPELINE</text>
+
+  <rect x="516" y="214" width="398" height="142" rx="13" fill="#ffffff" stroke="#2f8f9d" stroke-width="2"/>
+  <text x="545" y="247" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#176b77">EEG recording</text>
+  <path d="M541 307 L558 307 L568 286 L577 324 L588 267 L599 318 L612 299 L624 307 L637 283 L647 322 L660 302 L672 308 L687 274 L699 315 L714 295 L728 306 L741 285 L753 320 L767 300 L782 308 L796 279 L807 317 L822 298 L837 307 L851 288 L863 318 L879 300" fill="none" stroke="#2f8f9d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M541 329 H881" stroke="#8aa4b5" stroke-width="2"/><text x="882" y="348" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#46617b">time</text>
+
+  <path d="M715 360 V386" stroke="#7451c8" stroke-width="3" marker-end="url(#arrowViolet)"/>
+  <rect x="516" y="392" width="398" height="142" rx="13" fill="#ffffff" stroke="#7451c8" stroke-width="2"/>
+  <text x="545" y="426" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#5b3cad">Spectral features</text>
+  <text x="545" y="453" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#5b3cad">six frequency ranges</text>
+  <g transform="translate(558 474)">
+    <rect x="0" y="27" width="33" height="22" fill="#ddd3fa"/><rect x="43" y="17" width="33" height="32" fill="#cfc1f4"/><rect x="86" y="7" width="33" height="42" fill="#baa6eb"/><rect x="129" y="0" width="33" height="49" fill="#a78fdf"/><rect x="172" y="12" width="33" height="37" fill="#8f73d3"/><rect x="215" y="22" width="33" height="27" fill="#7451c8"/>
+    <path d="M-4 51 H258" stroke="#46617b" stroke-width="2"/>
+    <text x="16" y="70" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#46617b">1</text><text x="59" y="70" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#46617b">2</text><text x="102" y="70" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#46617b">3</text><text x="145" y="70" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#46617b">4</text><text x="188" y="70" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#46617b">5</text><text x="231" y="70" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#46617b">6</text>
+  </g>
+
+  <path d="M715 538 V566" stroke="#7451c8" stroke-width="3" marker-end="url(#arrowViolet)"/>
+  <rect x="516" y="572" width="398" height="166" rx="13" fill="#ffffff" stroke="#7451c8" stroke-width="2"/>
+  <text x="545" y="607" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#5b3cad">13-class decoding</text>
+  <g transform="translate(557 637)">
+    <circle cx="15" cy="28" r="10" fill="#ddd3fa" stroke="#7451c8" stroke-width="2"/><circle cx="15" cy="74" r="10" fill="#ddd3fa" stroke="#7451c8" stroke-width="2"/><circle cx="95" cy="5" r="10" fill="#cfc1f4" stroke="#7451c8" stroke-width="2"/><circle cx="95" cy="51" r="10" fill="#cfc1f4" stroke="#7451c8" stroke-width="2"/><circle cx="95" cy="97" r="10" fill="#cfc1f4" stroke="#7451c8" stroke-width="2"/><circle cx="175" cy="28" r="10" fill="#a78fdf" stroke="#7451c8" stroke-width="2"/><circle cx="175" cy="74" r="10" fill="#a78fdf" stroke="#7451c8" stroke-width="2"/>
+    <g stroke="#8f73d3" stroke-width="2"><path d="M25 28 L85 5 M25 28 L85 51 M25 28 L85 97 M25 74 L85 5 M25 74 L85 51 M25 74 L85 97 M105 5 L165 28 M105 5 L165 74 M105 51 L165 28 M105 51 L165 74 M105 97 L165 28 M105 97 L165 74"/></g>
+    <rect x="213" y="17" width="80" height="68" rx="8" fill="#eeeafd" stroke="#7451c8" stroke-width="2"/><path d="M224 72 L238 56 L249 65 L262 43 L277 57" fill="none" stroke="#7451c8" stroke-width="3"/>
+  </g>
+
+  <!-- ANALYSES -->
+  <g filter="url(#shadow)"><rect x="982" y="138" width="474" height="650" rx="18" fill="#faf9ff" stroke="#b7a8e8" stroke-width="2"/></g>
+  <text x="1219" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#5b3cad">PARALLEL ANALYSES</text>
+
+  <rect x="1018" y="208" width="402" height="144" rx="13" fill="#ffffff" stroke="#8066c9" stroke-width="2"/>
+  <circle cx="1063" cy="257" r="27" fill="#eeeafd" stroke="#8066c9" stroke-width="2"/>
+  <path d="M1050 256 C1044 238 1064 227 1076 239 C1090 252 1080 269 1070 279 C1057 289 1045 277 1050 256 Z" fill="none" stroke="#8066c9" stroke-width="3"/><path d="M1063 237 C1061 249 1061 266 1063 281 M1052 253 C1060 257 1071 257 1080 253" fill="none" stroke="#8066c9" stroke-width="2"/>
+  <text x="1108" y="246" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#44337a">Single-channel /</text><text x="1108" y="271" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#44337a">cortical groups</text>
+  <rect x="1108" y="292" width="250" height="34" rx="17" fill="#eeeafd"/><text x="1233" y="315" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#44337a">Broca · Wernicke · auditory cortex</text>
+
+  <rect x="1018" y="372" width="402" height="144" rx="13" fill="#ffffff" stroke="#8066c9" stroke-width="2"/>
+  <circle cx="1063" cy="427" r="27" fill="#eeeafd" stroke="#8066c9" stroke-width="2"/><path d="M1047 427 H1079 M1051 416 H1075 M1051 438 H1075" stroke="#8066c9" stroke-width="3" stroke-linecap="round"/><path d="M1056 409 V445 M1064 409 V445 M1072 409 V445" stroke="#8066c9" stroke-width="2"/>
+  <text x="1108" y="418" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#44337a">Word properties</text>
+  <rect x="1108" y="442" width="106" height="32" rx="16" fill="#eeeafd"/><text x="1161" y="463" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#44337a">syllables</text>
+  <rect x="1224" y="442" width="166" height="32" rx="16" fill="#eeeafd"/><text x="1307" y="463" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#44337a">concrete vs abstract</text>
+  <path d="M1111 492 C1170 480 1241 505 1300 489 C1330 481 1357 491 1389 482" fill="none" stroke="#8066c9" stroke-width="2"/><text x="1250" y="507" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#44337a">cross-paradigm correlation</text>
+
+  <rect x="1018" y="536" width="402" height="186" rx="13" fill="#ffffff" stroke="#8066c9" stroke-width="2"/>
+  <text x="1053" y="573" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#44337a">Multiclass scalability</text>
+  <path d="M1060 681 H1378 M1060 681 V598" stroke="#46617b" stroke-width="2"/>
+  <path d="M1075 613 C1124 617 1158 628 1196 641 C1237 654 1276 666 1330 674 C1351 677 1366 679 1377 681" fill="none" stroke="#8066c9" stroke-width="4" stroke-linecap="round"/>
+  <text x="1218" y="706" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#44337a">performance decreases as classes increase</text>
+
+  <!-- FINDINGS -->
+  <g filter="url(#shadow)"><rect x="1486" y="138" width="286" height="650" rx="18" fill="#fffaf0" stroke="#e7ba67" stroke-width="2"/></g>
+  <text x="1629" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#925d0c">REPORTED FINDINGS</text>
+  <rect x="1512" y="210" width="234" height="122" rx="13" fill="#fff1d6" stroke="#d28a23" stroke-width="2"/>
+  <text x="1629" y="242" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#713f12">High-frequency</text><text x="1629" y="266" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#713f12">features strongest</text>
+  <g transform="translate(1546 283)"><rect x="0" y="20" width="18" height="22" fill="#f1c778"/><rect x="27" y="12" width="18" height="30" fill="#e8ae4c"/><rect x="54" y="4" width="18" height="38" fill="#d28a23"/><rect x="81" y="0" width="18" height="42" fill="#b86e0e"/><rect x="108" y="7" width="18" height="35" fill="#d28a23"/></g>
+  <rect x="1512" y="358" width="234" height="92" rx="13" fill="#fff1d6" stroke="#d28a23" stroke-width="2"/><text x="1629" y="389" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#713f12">Imagined speech</text><text x="1629" y="421" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#713f12">39.73 ± 5.64%</text>
+  <rect x="1512" y="472" width="234" height="92" rx="13" fill="#fff1d6" stroke="#d28a23" stroke-width="2"/><text x="1629" y="503" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#713f12">Visual imagery</text><text x="1629" y="535" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#713f12">40.14 ± 4.17%</text>
+  <rect x="1512" y="590" width="234" height="140" rx="13" fill="#eaf5e8" stroke="#5b9b59" stroke-width="2"/><text x="1629" y="622" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#245b2c">Both paradigms support</text><text x="1629" y="648" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#245b2c">intuitive multiclass BCI</text><text x="1629" y="674" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#245b2c">communication</text>
+
+  <!-- directional story -->
+  <path d="M422 569 H474" stroke="#2f8f9d" stroke-width="4" marker-end="url(#arrowTeal)"/>
+  <path d="M914 655 C944 655 955 280 1012 280" fill="none" stroke="#7451c8" stroke-width="3" marker-end="url(#arrowViolet)"/>
+  <path d="M914 655 C950 655 956 444 1012 444" fill="none" stroke="#7451c8" stroke-width="3" marker-end="url(#arrowViolet)"/>
+  <path d="M914 655 C950 655 962 630 1012 630" fill="none" stroke="#7451c8" stroke-width="3" marker-end="url(#arrowViolet)"/>
+  <path d="M1422 280 H1480" stroke="#d28a23" stroke-width="3" marker-end="url(#arrowAmber)"/>
+  <path d="M1422 444 H1480" stroke="#d28a23" stroke-width="3" marker-end="url(#arrowAmber)"/>
+  <path d="M1422 630 H1480" stroke="#d28a23" stroke-width="3" marker-end="url(#arrowAmber)"/>
+
+  <text x="900" y="852" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#64748b">Original summary diagram based on the public record; not a reproduction of the paper's artwork.</text>
+</svg>

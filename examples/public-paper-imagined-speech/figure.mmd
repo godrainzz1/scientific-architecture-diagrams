@@ -1,0 +1,88 @@
+---
+title: "Intuitive BCI Communication: Imagined Speech + Visual Imagery"
+---
+%% Original summary diagram based on the public 2020 IEEE paper.
+%% The source is intentionally independent of any private project.
+%%{init: {
+  'theme': 'base',
+  'themeVariables': {
+    'fontFamily': 'Arial, Helvetica, sans-serif',
+    'fontSize': '16px',
+    'primaryTextColor': '#1f2937',
+    'lineColor': '#64748b',
+    'clusterBkg': '#f8fafc',
+    'clusterBorder': '#cbd5e1'
+  },
+  'flowchart': {
+    'htmlLabels': true,
+    'curve': 'basis',
+    'nodeSpacing': 92,
+    'rankSpacing': 58,
+    'padding': 12
+  }
+}}%%
+flowchart LR
+  subgraph TASKS["Tasks"]
+    direction TB
+    P["22 subjects"]
+    IS["Imagined speech"]
+    VI["Visual imagery"]
+    C["12 words / phrases + rest<br/>13 classes"]
+    P --> IS
+    P --> VI
+    IS --> C
+    VI --> C
+  end
+
+  subgraph EEG["EEG"]
+    direction TB
+    ACQ["EEG acquisition"] --> SPEC["Spectral features<br/>6 frequency ranges"] --> DEC["13-class decoding"]
+  end
+
+  subgraph PAR["Analysis"]
+    direction TB
+    REG["Single-channel /<br/>cortical groups"] --> LANG["Broca · Wernicke<br/>auditory cortex"]
+    WORD["Word properties"] --> PROP["Syllables · concrete vs abstract<br/>cross-paradigm correlation"]
+    SCALE["Multiclass scalability"] --> TREND["Performance decreases<br/>as classes increase"]
+    JOIN["Analysis outcomes"]
+    LANG --> JOIN
+    PROP --> JOIN
+    TREND --> JOIN
+  end
+
+  subgraph FIND["Results"]
+    direction TB
+    HF["High-frequency<br/>features strongest"]
+    IMS["Imagined speech<br/>39.73 ± 5.64%"]
+    VIS["Visual imagery<br/>40.14 ± 4.17%"]
+    OUT["Both paradigms support<br/>intuitive multiclass BCI communication"]
+    HF --> OUT
+    IMS --> OUT
+    VIS --> OUT
+  end
+
+  C --> ACQ
+  DEC --> REG
+  DEC --> WORD
+  DEC --> SCALE
+  JOIN --> HF
+  JOIN --> IMS
+  JOIN --> VIS
+
+  classDef task fill:#e7f3f5,stroke:#2f8f9d,color:#164e63,stroke-width:1.6px;
+  classDef analysis fill:#eeeafd,stroke:#8066c9,color:#44337a,stroke-width:1.6px;
+  classDef finding fill:#fff1d6,stroke:#d7932f,color:#713f12,stroke-width:1.6px;
+  classDef outcome fill:#eaf5e8,stroke:#5b9b59,color:#245b2c,stroke-width:1.8px,font-weight:bold;
+  classDef note fill:#f1f5f9,stroke:#94a3b8,color:#334155,stroke-width:1.2px;
+
+  class P,IS,VI,C task;
+  class ACQ,SPEC,DEC,REG,LANG,WORD,PROP,SCALE,TREND,JOIN analysis;
+  class HF,IMS,VIS finding;
+  class OUT outcome;
+
+  style TASKS fill:#f3fbfc,stroke:#9ccfd6,stroke-width:1.3px;
+  style EEG fill:#faf9ff,stroke:#b8aae8,stroke-width:1.3px;
+  style PAR fill:#faf9ff,stroke:#b8aae8,stroke-width:1.3px;
+  style FIND fill:#fffaf0,stroke:#edc47b,stroke-width:1.3px;
+
+  linkStyle default stroke:#64748b,stroke-width:1.5px;

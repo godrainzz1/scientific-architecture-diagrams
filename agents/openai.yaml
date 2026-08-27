@@ -1,0 +1,5 @@
+interface:
+  display_name: "Scientific Architecture Diagrams"
+  short_description: "Grounded AI + Mermaid research diagrams"
+  brand_color: "#2F6FD1"
+  default_prompt: "Use $scientific-architecture-diagrams to rebuild this research architecture figure from the paper and source code."
